@@ -1,0 +1,48 @@
+.taskbar-apps {
+  display: flex;
+  flex: 1;
+  gap: 3px;
+  margin: 0 12px;
+}
+
+.taskbar-app {
+  background: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  padding: 3px 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  min-width: 140px;
+  max-width: 220px;
+  height: 26px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.taskbar-app:hover {
+  background: #d4d0c8;
+}
+
+.taskbar-app:active {
+  border: 2px inset #c0c0c0;
+}
+
+.taskbar-app.active {
+  border: 2px inset #c0c0c0;
+  background: #c0c0c0;
+}
+
+.taskbar-app.minimized {
+  opacity: 0.8;
+}
+
+.taskbar-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}

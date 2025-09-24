@@ -1,0 +1,48 @@
+.window-resize-handle {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 16px;
+  height: 16px;
+  cursor: se-resize;
+  background: linear-gradient(
+    -45deg,
+    transparent 0%,
+    transparent 30%,
+    #808080 30%,
+    #808080 40%,
+    transparent 40%,
+    transparent 60%,
+    #808080 60%,
+    #808080 70%,
+    transparent 70%
+  );
+}
+
+.window-resize-handle:hover {
+  background: linear-gradient(
+    -45deg,
+    transparent 0%,
+    transparent 30%,
+    #000 30%,
+    #000 40%,
+    transparent 40%,
+    transparent 60%,
+    #000 60%,
+    #000 70%,
+    transparent 70%
+  );
+}
+
+.win95-window.dragging {
+  opacity: 0.9;
+  transition: none;
+}
+
+.window-title-bar {
+  cursor: move;
+}
+
+.window-title-bar:hover {
+  background: linear-gradient(to right, #000080, #0000a0);
+}

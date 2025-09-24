@@ -1,0 +1,145 @@
+.calculator-app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #c0c0c0;
+  padding: 8px;
+  font-family: 'MS Sans Serif', 'Arial', sans-serif;
+}
+
+.calculator-display {
+  margin-bottom: 8px;
+}
+
+.calculator-screen {
+  background: white;
+  border: 2px inset #c0c0c0;
+  padding: 8px;
+  text-align: right;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.calculator-buttons {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.button-row {
+  display: flex;
+  gap: 2px;
+  flex: 1;
+}
+
+.calc-button {
+  flex: 1;
+  background: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.calc-button:hover {
+  background: #d4d0c8;
+}
+
+.calc-button:active {
+  border: 2px inset #c0c0c0;
+  background: #a0a0a0;
+}
+
+.calc-button.number {
+  background: white;
+  border: 2px outset #c0c0c0;
+}
+
+.calc-button.number:hover {
+  background: #f0f0f0;
+}
+
+.calc-button.number:active {
+  border: 2px inset #c0c0c0;
+}
+
+.calc-button.operator {
+  background: #f0f0f0;
+  border: 2px outset #c0c0c0;
+}
+
+.calc-button.operator:hover {
+  background: #e0e0e0;
+}
+
+.calc-button.operator:active {
+  border: 2px inset #c0c0c0;
+}
+
+.calc-button.function {
+  background: #e0e0e0;
+  border: 2px outset #c0c0c0;
+}
+
+.calc-button.function:hover {
+  background: #d0d0d0;
+}
+
+.calc-button.function:active {
+  border: 2px inset #c0c0c0;
+}
+
+.calc-button.memory {
+  background: #d0d0d0;
+  border: 2px outset #c0c0c0;
+  font-size: 10px;
+}
+
+.calc-button.memory:hover {
+  background: #c0c0c0;
+}
+
+.calc-button.memory:active {
+  border: 2px inset #c0c0c0;
+}
+
+.calc-button.zero {
+  flex: 2;
+}
+
+.calc-button.equals {
+  background: #000080;
+  color: white;
+  border: 2px outset #000080;
+}
+
+.calc-button.equals:hover {
+  background: #0000a0;
+}
+
+.calc-button.equals:active {
+  border: 2px inset #000080;
+}
+
+.calculator-status {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 4px;
+  background: #c0c0c0;
+  border-top: 1px solid #808080;
+  font-size: 10px;
+  margin-top: 8px;
+}

@@ -1,0 +1,353 @@
+/* Windows 95 Desktop Styles */
+.desktop {
+  width: 100vw;
+  height: 100vh;
+  background: #008080;
+  position: relative;
+  overflow: hidden;
+  font-family: 'MS Sans Serif', 'Arial', sans-serif;
+  font-size: 11px;
+  user-select: none;
+}
+
+.desktop-background {
+  width: 100%;
+  height: calc(100% - 32px);
+  background: #008080;
+  position: relative;
+}
+
+/* Windows 95 Button Styles */
+.win95-button {
+  background: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  padding: 4px 12px;
+  font-family: 'MS Sans Serif', 'Arial', sans-serif;
+  font-size: 11px;
+  font-weight: normal;
+  cursor: pointer;
+  min-width: 80px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  box-shadow: none;
+  outline: none;
+}
+
+.win95-button:hover {
+  background: #d4d0c8;
+}
+
+.win95-button:active {
+  border: 2px inset #c0c0c0;
+  background: #a0a0a0;
+}
+
+.win95-button:focus {
+  outline: 1px dotted #000;
+}
+
+/* Window Styles */
+.win95-window {
+  background: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  position: absolute;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  min-width: 300px;
+  min-height: 200px;
+}
+
+.win95-window.active {
+  border: 2px outset #c0c0c0;
+}
+
+.win95-window.inactive {
+  border: 2px inset #c0c0c0;
+  background: #c0c0c0;
+}
+
+.window-title-bar {
+  background: linear-gradient(to right, #000080, #000080);
+  color: white;
+  padding: 3px 6px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: move;
+  font-weight: bold;
+  font-size: 11px;
+  border-bottom: 1px solid #000080;
+}
+
+.window-title {
+  flex: 1;
+  margin-left: 4px;
+}
+
+.window-controls {
+  display: flex;
+  gap: 1px;
+}
+
+.window-control-button {
+  width: 18px;
+  height: 16px;
+  background: #c0c0c0;
+  border: 1px outset #c0c0c0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  color: #000;
+  margin-left: 2px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.window-control-button:hover {
+  background: #d4d0c8;
+}
+
+.window-control-button:active {
+  border: 1px inset #c0c0c0;
+}
+
+.window-content {
+  padding: 8px;
+  height: calc(100% - 22px);
+  overflow: auto;
+  background: #c0c0c0;
+}
+
+/* Taskbar Styles */
+.taskbar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  background: #c0c0c0;
+  border-top: 2px outset #c0c0c0;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+}
+
+.start-button {
+  background: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  padding: 4px 12px;
+  margin: 3px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 11px;
+  min-width: 70px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.start-button:hover {
+  background: #d4d0c8;
+}
+
+.start-button:active {
+  border: 2px inset #c0c0c0;
+}
+
+.start-button.active {
+  border: 2px inset #c0c0c0;
+  background: #a0a0a0;
+}
+
+/* Start Menu Styles */
+.start-menu {
+  position: absolute;
+  bottom: 32px;
+  left: 0;
+  width: 220px;
+  background: #c0c0c0;
+  border: 2px outset #c0c0c0;
+  z-index: 1001;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+.start-menu-header {
+  background: #000080;
+  color: white;
+  padding: 6px 12px;
+  font-weight: bold;
+  font-size: 11px;
+  border-bottom: 1px solid #000080;
+}
+
+.start-menu-item {
+  padding: 6px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  min-height: 22px;
+}
+
+.start-menu-item:hover {
+  background: #000080;
+  color: white;
+}
+
+.start-menu-separator {
+  height: 2px;
+  background: #808080;
+  margin: 3px 0;
+}
+
+/* Desktop Icons */
+.desktop-icons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20px;
+}
+
+.desktop-icon {
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  text-align: center;
+  font-size: 11px;
+  color: white;
+  text-shadow: 1px 1px 0px #000;
+  padding: 4px;
+  border-radius: 0;
+}
+
+.desktop-icon:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.desktop-icon.selected {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.desktop-icon.dragging {
+  opacity: 0.7;
+  z-index: 1000;
+}
+
+.desktop-icon img {
+  width: 36px;
+  height: 36px;
+  margin-bottom: 6px;
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: #c0c0c0;
+  border: 1px inset #c0c0c0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c0c0c0;
+  border: 1px outset #c0c0c0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4d0c8;
+}
+
+::-webkit-scrollbar-corner {
+  background: #c0c0c0;
+}
+
+/* Input Styles */
+.win95-input {
+  background: white;
+  border: 2px inset #c0c0c0;
+  padding: 2px 4px;
+  font-family: 'MS Sans Serif', 'Arial', sans-serif;
+  font-size: 11px;
+}
+
+.win95-input:focus {
+  outline: none;
+  border: 2px inset #000080;
+}
+
+/* Menu Styles */
+.win95-menu {
+  background: #c0c0c0;
+  border: 1px outset #c0c0c0;
+  position: absolute;
+  z-index: 1002;
+  min-width: 150px;
+}
+
+.win95-menu-item {
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.win95-menu-item:hover {
+  background: #000080;
+  color: white;
+}
+
+.win95-menu-item.disabled {
+  color: #808080;
+  cursor: not-allowed;
+}
+
+.win95-menu-item.disabled:hover {
+  background: transparent;
+  color: #808080;
+}
+
+/* Context Menu */
+.context-menu {
+  position: absolute;
+  background: #c0c0c0;
+  border: 1px outset #c0c0c0;
+  z-index: 1003;
+  min-width: 120px;
+}
+
+/* System Tray */
+.system-tray {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  margin-right: 8px;
+}
+
+.clock {
+  background: #c0c0c0;
+  border: 1px inset #c0c0c0;
+  padding: 2px 6px;
+  font-size: 11px;
+  min-width: 60px;
+  text-align: center;
+}
